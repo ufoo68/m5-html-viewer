@@ -1,0 +1,11 @@
+M5HtmlViewer	KEYWORD1
+M5HtmlViewerTheme	KEYWORD1
+M5HtmlViewerStyle	KEYWORD1
+setViewport	KEYWORD2
+setTheme	KEYWORD2
+setPadding	KEYWORD2
+setBaseTextSize	KEYWORD2
+setLineGap	KEYWORD2
+setScrollY	KEYWORD2
+contentHeight	KEYWORD2
+render	KEYWORD2
