@@ -3,6 +3,7 @@
 M5Stack/M5GFX向けの、小さなHTMLサブセットを描画するArduinoライブラリです。
 
 いきなりブラウザ互換を目指すのではなく、M5Stackの画面で設定画面、ヘルプ、端末内ドキュメント、簡単なカード表示を作るためのViewerとして設計しています。
+CSSとJavaScriptは今後も対応しません。
 
 ## 対応タグ
 
@@ -33,6 +34,11 @@ void loop() {
   M5.update();
 }
 ```
+
+## ドキュメント
+
+- [リファレンス](docs/reference.md)
+- [解説記事](docs/article.md)
 
 ## 方針
 
