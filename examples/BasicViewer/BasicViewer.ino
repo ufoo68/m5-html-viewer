@@ -6,7 +6,7 @@ int16_t scrollY = 0;
 
 const char* html = R"HTML(
 <h1>M5 HTML Viewer</h1>
-<p>Arduinoで使える、軽量なHTMLサブセットの描画テストです。</p>
+<p>This is a lightweight HTML subset rendering test for Arduino.</p>
 <hr>
 <h2>Supported tags</h2>
 <ul>
